@@ -4,21 +4,21 @@ export const Navbar = () => {
   // Opcional: Estado para saber qué link está activo
   const [active, setActive] = useState("Inicio");
 
-  const links = ["Inicio", "Acerca", "Proyectos", "Contacto"];
+  const links = ["Bienvenidos a API Simpsons"];
 
   return (
-    <nav className="fixed top-4 left-1/2 -translate-x-1/2 z-50">
+    <nav className="fixed top-4 left-1/2 -translate-x-1/2 z-50 w-200">
       {/* Este es el contenedor que crea el efecto "liquid glass"
        */}
       <div
         className="
         flex items-center justify-center gap-1
         px-4 py-3
-        bg-white/5  /* Fondo blanco con 5% de opacidad */
-        border border-white/10 /* Borde blanco sutil con 10% de opacidad */
-        rounded-full /* Esta es la clase clave para el efecto ovalado/píldora */
-        shadow-lg /* Una sombra suave para dar profundidad */
-        backdrop-blur-lg /* El efecto de desenfoque del fondo */
+        bg-white/5  
+        border border-white/10 
+        rounded-full 
+        shadow-lg 
+        backdrop-blur-lg 
       "
       >
         {/* Mapeo de los links de navegación */}
